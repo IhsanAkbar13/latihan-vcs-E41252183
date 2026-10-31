@@ -1,0 +1,5 @@
+# Mengabaikan file sementara
+*.tmp
+
+# Mengabaikan folder dependency
+node_modules/
