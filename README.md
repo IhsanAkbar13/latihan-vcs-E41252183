@@ -11,5 +11,12 @@
 Repository ini dibuat untuk memenuhi tugas praktikum
 mata kuliah Standarisasi Coding tentang Version Control
 dan Git. Tujuan proyek ini adalah mempelajari penggunaan repository,
-pengelolaan file, commit, dan riwayat perubahan Git. Saya ingin Memeplajari lebih dalam tentang github
+pengelolaan file, commit, dan riwayat perubahan Git. Saya ingin Memeplajari lebih dalam tentang github.
+
+## Tujuan Pembelajaran
+
+- Memahami konsep dasar Version Control.
+- Memahami perintah dasar Git.
+- Mempelajari cara menyimpan perubahan dengan commit.
+- Memahami fungsi file .gitignore.
 
